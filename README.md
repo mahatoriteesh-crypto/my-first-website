@@ -12,3 +12,4 @@ This is my first website project created using HTML, CSS and JavaScript.
 - Name: Ritesh Singh
 - Roll Number: 39
 -
+This project is now successfully published using GitHub Pages.
